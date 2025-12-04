@@ -1,6 +1,8 @@
 # My Fiscal Intelligence Hackathon Journey
 
-I joined the 10Alytics Hackathon about a week ago. It was a two day event focused on fiscal intelligence, and we had about ten hours to solve the challenge. Let me tell you what happened.
+I joined the 10Alytics Hackathon about a week ago. It was a two days event focused on fiscal intelligence, and we had about ten hours to solve the challenge. Let me tell you what happened.
+
+<img width="721" height="510" alt="image" src="https://github.com/user-attachments/assets/a504f0c9-0124-42a3-ad4c-3f51d71f92c5" />
 
 ## How It Started
 
